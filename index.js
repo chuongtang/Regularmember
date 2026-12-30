@@ -196,29 +196,29 @@ async function autoFillFromClipboard() {
     function getRate(memberType) {
       switch (memberType) {
         case 'Adult (26-64)':
-          return 90.20;
+          return 92.90;
         case '+ONE Adult (26-64)':
-          return 55.20;
+          return 56.85;
         case 'Senior (65+)':
-          return 58.95
+          return 60.70
         case '+ONE Senior (65+)':
-          return 55.20;
+          return 56.85;
         case 'Young Adult (18-25)':
-          return 71.25;
+          return 73.40;
         case '+ONE Young Adult (18-25)':
-          return 43.55;
+          return 44.85;
         case 'Youth (12-17)':
-          return 43.90;
+          return 45.25;
         case '+ONE Youth (12-17)':
-          return 11.55;
-        case 'Child (10-11)':
-          return 38.10;
+          return 12.20;
+        case 'Child (8-11)':
+          return 39.25;
         case '+ONE Child (10-11)':
-          return 9.65;
-          case 'Child (0-9)':
-          return 35.6;
-        case '+ONE Child (2-9)':
-          return 6.80;  
+          return 9.95;
+          case 'Child (3-7)':
+          return 36.65;
+        case '+ONE Child (3-9)':
+          return 7.00;  
         default:
           return ' ';
       }
